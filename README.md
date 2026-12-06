@@ -1,5 +1,8 @@
 # mi-primer-notebook-en-Colab-variables-y-tipos
 mi primer notebook en Colab: variables y tipos
+
+https://colab.research.google.com/drive/1H1h7m9l2TYwG4R64-ayMcwLPHPmYEdIP#scrollTo=haubObxz42n1
+
 print("Hola, Big Data")
 
 
